@@ -1,0 +1,5 @@
+service: new-portal-homepage
+owner: group:default/kubecon-squad
+environment: production
+replicas: 3
+readinessProbe: /health
