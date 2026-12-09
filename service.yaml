@@ -1,0 +1,4 @@
+service:
+  name: new-portal-homepage
+  owner: group:default/kubecon-squad
+  environment: development
